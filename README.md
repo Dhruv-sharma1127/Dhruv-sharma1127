@@ -1,47 +1,73 @@
-👋 Hi, I'm Dhruv Sharma
+# 👋 Hi, I'm Dhruv Sharma
 
-🌱 Computer Science student @GLA University 
+### 📊 Aspiring Data Analyst | B.Tech CSE 2027
 
-Passionate about Full Stack Development, Open Source, and Cloud Computing. 
+🎓 Computer Science student at GLA University, Mathura.
 
-Learning Java & DSA | Focused on building real-world projects.
+📈 Passionate about Data Analytics, Business Intelligence and Data Visualization.
+
+🌱 Currently learning Advanced SQL, Excel and Power BI.
 
 ---
 
 ## 🚀 Skills & Tools
 
-### *Programming Languages*
-- Java, C Basics, JavaScript  
-### *Core Subjects*
-- Data Structures & Algorithms (DSA)  - Computer Science Fundamentals
-### *Web Development*
-- HTML, CSS, JavaScript  
-### *Tools & Platforms*
-- Git, GitHub, VS Code
-### *Interests*
-- Web Development, Open Source Contributions, Cloud Computing  
+### Programming Languages
+- Python, SQL, Java
+
+### Data Analytics
+- Pandas, NumPy
+- Data Cleaning & Validation
+- Customer Segmentation
+- KPI Analysis
+
+### Databases
+- SQLite
+
+### Data Visualization (Learning)
+- Microsoft Power BI
+- Microsoft Excel
+- Matplotlib & Seaborn
+
+### Developer Tools
+- Git, GitHub, VS Code, Flask
+
 ---
+
+## 📂 Projects
+
+### Customer Churn Analysis and Retention Optimization
+- Customer Data Analysis
+- Churn and Retention Analysis
+- Interactive Dashboard
+- Business Insights
+
+### AI Resume Analyzer
+- Resume Analysis and Skill Gap Identification
+
+### AI Chatbot
+- Microsoft Azure OpenAI API
+
+---
+
+## 📜 Certifications
+
+- Generative AI with Azure
+- AI Foundations Associate - Oracle University
+- Introduction to Generative AI - Google Cloud
+
+---
+
+## 🏆 Achievements
+
+- Solved 200+ coding problems on LeetCode
+- 2nd position in inter-college cricket competition
+
+---
+
 ## 🌐 Connect with Me
 
-- *LinkedIn:* (www.linkedin.com/in/dhruv-sharma-4b2286359)  
-- *LeetCode:* (https://leetcode.com/u/DhruvSharma112/)  
-- *Email:* (dhruvpandit1127@gmail.com)  
-
----
-
-Thanks for visiting my profile! 😊
-
-<!--
-**Dhruv-sharma1127/Dhruv-sharma1127** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [LinkedIn](https://www.linkedin.com/in/dhruv-sharma-4b2286359/)
+- [LeetCode](https://leetcode.com/u/DhruvSharma112/)
+- [Portfolio](https://portfolio-psi-hazel-88.vercel.app/)
+- Email: dhruvpandit1127@gmail.com
